@@ -1,0 +1,26 @@
+{
+    "faster_rcnn": {
+        "total_params_M": 19.03,
+        "trainable_params_M": 18.97,
+        "latency_ms": 34.25,
+        "fps": 29.2
+    },
+    "ssd": {
+        "total_params_M": 26.29,
+        "trainable_params_M": 26.25,
+        "latency_ms": 31.31,
+        "fps": 31.9
+    },
+    "efficientdet": {
+        "total_params_M": 3.84,
+        "trainable_params_M": 3.84,
+        "latency_ms": 41.73,
+        "fps": 24.0
+    },
+    "detr": {
+        "total_params_M": 41.87,
+        "trainable_params_M": 0.36,
+        "latency_ms": 50.62,
+        "fps": 19.8
+    }
+}

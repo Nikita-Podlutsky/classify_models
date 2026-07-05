@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Data (raw/processed datasets — regenerated via prepare scripts, not versioned)
+data/raw/
+data/processed/
+data/
+
+# Model checkpoints / weights (reproducible via training scripts or auto-download,
+# too heavy for git history even with LFS)
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+results/logs/
+runs/
+
+# Experiment tracking
+wandb/
+mlruns/
+tensorboard/
+*.log
+
+# Caches
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.ipynb_checkpoints
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
